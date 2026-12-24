@@ -3,8 +3,8 @@
 # [POS]: Nemu 图形应用入口。保留系统隔离检查与手动授权。
 # [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 cask "nemu" do
-  version "0.1.0,2"
-  sha256 "5a702ba80f695dc94e4015f388e40e109cd2d1c89ce0b4fc214025f7138a1678"
+  version "0.1.0,3"
+  sha256 "6a67f937c18ab71262d8e2e68582233b9dc8afcf4e8a28316d013caf33d759cd"
 
   url "https://github.com/daftAI2026/nemu/releases/download/v#{version.csv.first}/Nemu-macOS-arm64.zip?build=#{version.csv.second}"
   name "Nemu"
