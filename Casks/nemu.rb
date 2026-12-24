@@ -1,12 +1,12 @@
-# [INPUT]: GitHub Release 的 arm64 ZIP 和对应 SHA-256。
+# [INPUT]: 版本与构建号定位 GitHub Release 的 arm64 ZIP，SHA-256 校验内容。
 # [OUTPUT]: Homebrew 将 Nemu.app 安装到应用程序目录。
 # [POS]: Nemu 图形应用入口。保留系统隔离检查与手动授权。
 # [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 cask "nemu" do
-  version "0.1.0"
-  sha256 "8309fa32faa7aafb6bd3a0a8fb9d8ac7948e89deaae269130948faddb6661255"
+  version "0.1.0,2"
+  sha256 "5a702ba80f695dc94e4015f388e40e109cd2d1c89ce0b4fc214025f7138a1678"
 
-  url "https://github.com/daftAI2026/nemu/releases/download/v#{version}/Nemu-macOS-arm64.zip"
+  url "https://github.com/daftAI2026/nemu/releases/download/v#{version.csv.first}/Nemu-macOS-arm64.zip?build=#{version.csv.second}"
   name "Nemu"
   desc "Show macOS app menus on hover or keep them visible"
   homepage "https://github.com/daftAI2026/nemu"
