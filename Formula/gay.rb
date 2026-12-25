@@ -2,7 +2,7 @@ class Gay < Formula
   desc "Zero-overhead cross-platform CLI trampoline for agy"
   homepage "https://github.com/daftAI2026/gay-cli"
   url "https://github.com/daftAI2026/gay-cli/archive/refs/tags/v0.1.3.tar.gz"
-  sha256 "3d79afb57ea1644297ef575218d79af6963dffbec430b86615d53525975de56b"
+  sha256 "f7bcdb4a0b2e9b11ae19316769a2c98891047930e024ec0861fc69260477e9e0"
   license "MIT"
 
   def install
